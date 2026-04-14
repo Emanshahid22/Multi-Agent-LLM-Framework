@@ -1,18 +1,32 @@
-# AgentLLM
-
-<p align="center"><img src="https://user-images.githubusercontent.com/18148989/234702228-c83aef13-9514-4cd6-9537-a72c3a0ca494.png"</img></p>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/18148989/234702228-c83aef13-9514-4cd6-9537-a72c3a0ca494.png" alt="AgentLLM Logo" />
+</p>
 
 <div align="center">
 
-<a href="https://agentllm.vercel.app/">![Demo](https://img.shields.io/badge/Demo-AgentLLM-green)</a>
-[![Medium Badge](https://badgen.net/badge/icon/medium?icon=medium&label)](https://medium.com/@idosalomon)
-[![Twitter Follow](https://img.shields.io/twitter/follow/idosal1?style=social)](https://twitter.com/idosal1)
+# AgentLLM -Implementation
+
+**AgentLLM** is a cutting-edge proof of concept designed and implemented by **Eman Shahid**. It utilizes open-source Large Language Models (LLMs) to develop autonomous agents that operate directly within the browser.
+
+[![Portfolio Badge](https://badgen.net/badge/icon/GitHub?icon=github&label=Portfolio)](https://github.com/Emanshahid22)
+[![LinkedIn Badge](www.linkedin.com/in/eman-shahid-data-scientist-5639b9287)
 
 </div>
 
 ---
 
-<b>AgentLLM</b> is the first proof of concept to utilize an open-source large language model (LLM) to develop autonomous agents that operate solely on the browser. Its main goal is to demonstrate that embedded LLMs have the ability to handle the complex goal-oriented tasks of autonomous agents with acceptable performance. Learn more on [Medium](https://medium.com/@idosalomon/agentllm-revolutionizing-autonomous-agent-applications-with-browser-native-llms-93768d0beec5?source=friends_link&sk=716c84d77108d81029e1918f19d86f4c) and feel free to check out the [demo](https://agentllm.vercel.app/).
+### 🌟 Project Overview
+The main goal of this project is to demonstrate that embedded LLMs have the ability to handle complex, goal-oriented tasks of autonomous agents with acceptable performance, all without relying on heavy remote servers.
+
+### 🚀 Key Features
+* **Browser-Native:** Runs entirely on the browser using WebGPU for high performance.
+* **Autonomous Agents:** Capable of breaking down complex goals into executable tasks.
+* **Privacy-Focused:** No data leaves your machine; inference happens locally.
+* **Modern Tech Stack:** Built with WebLLM, React, and Tailwind CSS.
+
+---
+
+<b>AgentLLM</b> is the first proof of concept to utilize an open-source large language model (LLM) to develop autonomous agents that operate solely on the browser. Its main goal is to demonstrate that embedded LLMs have the ability to handle the complex goal-oriented tasks of autonomous agents with acceptable performance. Learn more on [Medium](https://medium.com/@idosalomon/agentllm-revolutionizing-autonomous-agent-applications-with-browser-native-llms-93768d0beec5?source=friends_link&sk=716c84d77108d81029e1918f19d86f4c) and feel free to check out the .
 
 &nbsp;
 
