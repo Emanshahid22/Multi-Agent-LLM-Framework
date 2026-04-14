@@ -9,7 +9,7 @@
 **AgentLLM** is a cutting-edge proof of concept designed and implemented by **Eman Shahid**. It utilizes open-source Large Language Models (LLMs) to develop autonomous agents that operate directly within the browser.
 
 [![Portfolio Badge](https://badgen.net/badge/icon/GitHub?icon=github&label=Portfolio)](https://github.com/Emanshahid22)
-[![LinkedIn Badge](www.linkedin.com/in/eman-shahid-data-scientist-5639b9287)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/eman-shahid-data-scientist-5639b9287)
 
 </div>
 
